@@ -62,10 +62,10 @@ NOTE: NetApp utilise Microsoft Entra ID comme fournisseur d’identité pour les
 Une fois la connexion réussie, NetApp stockera le nom d'utilisateur NSS.
 
 +
-Il s'agit d'un identifiant généré par le système et associé à votre adresse e-mail. Sur la page *Gestion NSS*, vous pouvez consulter votre adresse e-mail depuis le image:icon-nss-menu.png["Une icône de trois points horizontaux"] menu.
+Il s'agit d'un identifiant généré par le système et associé à votre adresse e-mail. Sur la page *Gestion NSS*, vous pouvez consulter votre adresse e-mail depuis le image:icon-action.png["Une icône de trois points horizontaux"] menu.
 
 +
-** Si vous devez actualiser vos identifiant tokens de connexion, il existe également une option *Mettre à jour les identifiants* dans le menu image:icon-nss-menu.png["Une icône de trois points horizontaux"].
+** Si vous devez actualiser vos identifiant tokens de connexion, il existe également une option *Mettre à jour les identifiants* dans le menu image:icon-action.png["Une icône de trois points horizontaux"].
 +
 Cette option vous invite à vous reconnecter. Veuillez noter que le jeton de ces comptes expire après 90 jours. Vous recevrez une notification à ce sujet.
 
