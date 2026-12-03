@@ -129,7 +129,7 @@ Notez ce qui suit :
 
 * Apportez votre propre vin
 +
-Pour Cloud Volumes ONTAP, les licences basées sur la capacité et les licences basées sur les nœuds sont prises en charge avec BYOL.
+Pour Cloud Volumes ONTAP, seule la licence basée sur la capacité est prise en charge avec BYOL.
 
 
 | Non 

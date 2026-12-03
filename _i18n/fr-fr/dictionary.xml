@@ -1160,7 +1160,6 @@
   <block id="7fe4c05710aa3ce341a005ab26b2dfdf" category="list-text">Pour Cloud Volumes ONTAP, seules les licences basées sur la capacité sont prises en charge.</block>
   <block id="a5d9109cf2a557dd2c28d954ee774fd8" category="list-text">Dans Azure, les contrats annuels ne sont pas pris en charge avec les régions gouvernementales.</block>
   <block id="b650b6a0e30782e5c59c3db6f2644347" category="list-text">Apportez votre propre vin</block>
-  <block id="762e4ad93da7526b1209d0aed9dd1b9d" category="paragraph">Pour Cloud Volumes ONTAP, les licences basées sur la capacité et les licences basées sur les nœuds sont prises en charge avec BYOL.</block>
   <block id="838ac5ba738d283ecc822963f2f2d06a" category="list-text">Comment démarrer avec le mode restreint</block>
   <block id="999ae70b12514c648b606bf0f3afabcb" category="inline-link-macro">Découvrez comment démarrer avec le mode restreint</block>
   <block id="aa200c19289e5050e77edc0bccc67c2b" category="cell">Domaine de produits</block>
@@ -5253,9 +5252,7 @@
   <block id="a00e8da6f2ef49b19a8e29dabe72308c" category="cell">Oui* (inutile en cas de réplication de ONTAP sur site vers ONTAP sur site)</block>
   <block id="cfab1ba8c67c7c838db98d666f02a132" category="cell">--</block>
   <block id="f4c24ff9a6eed35a6103620418728351" category="list-text">Seul BYOL est pris en charge avec le mode privé.</block>
-  <block id="060238ee46c683d291e5e6499562da94" category="paragraph">Pour Cloud Volumes ONTAP BYOL, seules les licences par nœud sont prises en charge. Les licences basées sur la capacité ne sont pas prises en charge. Parce qu'une connexion Internet sortante n'est pas disponible, vous devez importer manuellement votre fichier de licence Cloud Volumes ONTAP dans la Console.</block>
   <block id="5f9f1c95fd759ee94e03d75b38ad2687" category="inline-link">Découvrez comment ajouter des licences</block>
-  <block id="2930700c460007635353231a13984ee4" category="paragraph"><block ref="2930700c460007635353231a13984ee4" category="inline-link-rx"></block></block>
   <block id="c5aed2c864c903761bd0e24c92279350" category="list-text">Mode privé installé sur site</block>
   <block id="1c6c64dc92029867c550924bc606f7a7" category="list-text">En mode privé, NetApp Backup and Recovery prend en charge uniquement la sauvegarde et la restauration des données du volume ONTAP.<block ref="764b29f6c7a40f8d3e7ca63270cbd6c5" category="inline-link-rx"></block></block>
   <block id="1b021f96102834ba370c95f2fe7f48a9" category="list-text">La sauvegarde et la restauration des données d'application et des données de machine virtuelle ne sont pas prises en charge.</block>
@@ -6801,4 +6798,6 @@
   <block id="71a46466d77d0cd5d50207eac1b0c7fb" category="cell">application NetApp Console (accès Internet ou VM)</block>
   <block id="9fa7efb17129a6005852b17bc36e6f80" category="cell">Console VM de déploiement local</block>
   <block id="35002e1151d3e594f5c4f20b6a015e90" category="cell">Le trafic de gestion reste dans votre environnement, à l’exception des messages AutoSupport, des sauvegardes Backup and Recovery vers Amazon S3 ou Azure Blob Storage, et des requêtes adressées au point de terminaison du grand modèle de langage que vous configurez</block>
+  <block id="bbb18ca21baab0f669c95eaeb534b782" category="paragraph">Pour Cloud Volumes ONTAP, seule la licence basée sur la capacité est prise en charge avec BYOL.</block>
+  <block id="dc95dbabe56c5787e70ac3ecfa6fafe5" category="paragraph"><block ref="dc95dbabe56c5787e70ac3ecfa6fafe5" category="inline-link-rx"></block></block>
 </blocks>

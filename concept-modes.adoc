@@ -349,7 +349,7 @@ Notez ce qui suit :
 
 * Apportez votre propre vin
 +
-Pour Cloud Volumes ONTAP, les licences basées sur la capacité et les licences basées sur les nœuds sont prises en charge avec BYOL.
+Pour Cloud Volumes ONTAP, seule la licence basée sur la capacité est prise en charge avec BYOL.
 
 
 | Non 
@@ -479,12 +479,9 @@ Classification NetApp
 Licenses and subscriptions gestion des licences et des abonnements
 
 * Seul BYOL est pris en charge avec le mode privé.
-+
-Pour Cloud Volumes ONTAP BYOL, seules les licences par nœud sont prises en charge. Les licences basées sur la capacité ne sont pas prises en charge. Parce qu'une connexion Internet sortante n'est pas disponible, vous devez importer manuellement votre fichier de licence Cloud Volumes ONTAP dans la Console.
 
 
-
-https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-manage-node-licenses.html#add-unassigned-licenses["Découvrez comment ajouter des licences"^]
+https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-manage-capacity-licenses.html#how-licenses-are-added-to-netapp-console["Découvrez comment ajouter des licences"^]
 | Non 
 
 
