@@ -232,11 +232,9 @@ sidebar:
           - title: Rôles de sauvegarde et de récupération
             url: "/reference-iam-backup-rec-roles.html"
           - title: Rôles Cloud Volumes ONTAP
-            entries:
-            - title: Rôles Cloud Volumes ONTAP
-              url: "/reference-iam-cvo-roles.html"
-            - title: Configurer l'accès basé sur les rôles pour Cloud Volumes ONTAP
-              url: "/task-cvo-rbac-setup.html"
+            url: "/reference-iam-cvo-roles.html"
+          - title: Configurer l'accès basé sur les rôles pour Cloud Volumes ONTAP
+            url: "/task-cvo-rbac-setup.html"
           - title: Rôles de la classification des données
             url: "/reference-iam-data-classification.html"
           - title: Rôles de reprise après sinistre
